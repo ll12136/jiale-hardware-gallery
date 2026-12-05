@@ -66,8 +66,28 @@
         "src": "/photo-8.webp"
       },
       {
-        "title": "轮式机器人现场联调",
+        "title": "轮式机器人现场联调（人物卡通化）",
         "src": "/photo-6.webp"
+      },
+      {
+        "title": "嵌入式核心板",
+        "src": "/photo-pcb.webp"
+      },
+      {
+        "title": "双板硬件组件",
+        "src": "/photo-boards.webp"
+      },
+      {
+        "title": "轮式机器人实物",
+        "src": "/photo-robot.webp"
+      },
+      {
+        "title": "轮式机器人结构特写",
+        "src": "/photo-robot-detail.webp"
+      },
+      {
+        "title": "调试显示器（屏幕示意）",
+        "src": "/photo-console.webp"
       }
     ]
   },
@@ -78,15 +98,15 @@
     "bio": "在北京科创营，我在智能硬件项目里担任产品经理，和团队一起判断哪些功能先做、哪些方案能在现有条件下实现，最后完成样机。回到宿舍大家还会接着讨论，这也是我最怀念的一段经历。",
     "items": [
       {
-        "title": "硬科技创业课堂",
+        "title": "硬科技创业课堂（人物卡通化）",
         "src": "/photo-24.webp"
       },
       {
-        "title": "北京科创营合影",
+        "title": "北京科创营合影（人物卡通化）",
         "src": "/photo-34.webp"
       },
       {
-        "title": "科创营启动仪式",
+        "title": "科创营启动仪式（人物卡通化）",
         "src": "/photo-25.webp"
       },
       {
@@ -94,11 +114,11 @@
         "src": "/photo-27.webp"
       },
       {
-        "title": "团队合影",
+        "title": "团队合影（人物卡通化）",
         "src": "/photo-23.webp"
       },
       {
-        "title": "国家机器人检测与评定中心",
+        "title": "国家机器人检测与评定中心（人物卡通化）",
         "src": "/photo-20.webp"
       },
       {
@@ -106,7 +126,7 @@
         "src": "/photo-26.webp"
       },
       {
-        "title": "企业参访现场",
+        "title": "企业参访现场（人物卡通化）",
         "src": "/photo-28.webp"
       },
       {
@@ -114,7 +134,7 @@
         "src": "/photo-18.webp"
       },
       {
-        "title": "营地现场留影",
+        "title": "营地现场留影（人物卡通化）",
         "src": "/photo-22.webp"
       },
       {
@@ -194,23 +214,23 @@
         "src": "/award-4-4.jpg"
       },
       {
-        "title": "嵌入式竞赛现场",
+        "title": "嵌入式竞赛现场（人物卡通化）",
         "src": "/photo-32.webp"
       },
       {
-        "title": "实验台上的调试",
+        "title": "实验台上的调试（人物卡通化）",
         "src": "/photo-30.webp"
       },
       {
-        "title": "竞赛现场合影",
+        "title": "竞赛现场合影（人物卡通化）",
         "src": "/photo-29.webp"
       },
       {
-        "title": "团队现场留影",
+        "title": "团队现场留影（人物卡通化）",
         "src": "/photo-31.webp"
       },
       {
-        "title": "赛事团队合影",
+        "title": "赛事团队合影（人物卡通化）",
         "src": "/photo-33.webp"
       }
     ],
