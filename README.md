@@ -2,6 +2,10 @@
 
 使用 React Three Fiber 和 Three.js 制作的交互式个人展廊。沿走廊滚动、滑动或使用前进按钮，点击门扇即可进入硬件工作室、北京科创营、竞赛与实践、成果与下一站。竞赛房保留 4×4 奖状墙。
 
+## 在线访问
+
+https://ll12136.github.io/ —— 每次推送到 main 后，GitHub Actions（`.github/workflows/deploy.yml`）会执行 `npm ci --legacy-peer-deps` 与 `npm run build`，并把 `dist` 发布到 GitHub Pages。
+
 ## 本机运行
 
 使用 Node.js 22.12 或更新版本。在仓库目录执行：
