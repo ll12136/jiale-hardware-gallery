@@ -105,3 +105,6 @@
 !/exhibition/photo-robot.webp
 !/exhibition/photo-robot-detail.webp
 !/exhibition/photo-console.webp
+!/.github/
+!/.github/workflows/
+!/.github/workflows/deploy.yml
