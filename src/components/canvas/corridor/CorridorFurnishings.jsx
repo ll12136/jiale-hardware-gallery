@@ -6,7 +6,7 @@ function Timber({position,size,color='#aaa18b'}){
  return <mesh position={position}><boxGeometry args={size}/><meshBasicMaterial color={color}/></mesh>
 }
 function Workbench({z,side,study}){
- const drawing=useTexture('/study-'+study+'.webp');
+ const drawing=useTexture('study-'+study+'.webp');
  drawing.colorSpace=THREE.SRGBColorSpace;
  return <group position={[side*2.96,-1.75,z]} rotation={[0,-side*Math.PI/2,0]}>
   <Timber position={[0,.87,.02]} size={[2.05,.09,.68]}/>

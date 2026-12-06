@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 
 export default function PortfolioDoor({index,side,position,rotation,onEnter}){
-  const handle=useRef(),hinge=useRef(),{camera}=useThree(),[map,plaque]=useTexture(['/door-'+index+'.webp','/plaque-'+index+'.webp']);
+  const handle=useRef(),hinge=useRef(),{camera}=useThree(),[map,plaque]=useTexture(['door-'+index+'.webp','/plaque-'+index+'.webp']);
   map.colorSpace=plaque.colorSpace=THREE.SRGBColorSpace;
   const sign=side==='left'?1:-1;
   function enter(e){

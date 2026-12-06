@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-https://ll12136.github.io/ —— 每次推送到 main 后，GitHub Actions（`.github/workflows/deploy.yml`）会执行 `npm ci --legacy-peer-deps` 与 `npm run build`，并把 `dist` 发布到 GitHub Pages。
+https://ll12136.github.io/jiale-hardware-gallery/ —— 每次推送到 main 后，GitHub Actions（`.github/workflows/deploy.yml`）会执行 `npm ci --legacy-peer-deps` 与 `npm run build`（base 为 `/jiale-hardware-gallery/`），并把 `dist` 发布到 GitHub Pages。展品图片路径均为相对路径，改仓库名时只需同步 `vite.config.js` 的 base 与工作流里的 `VITE_BASE`。
 
 ## 本机运行
 
